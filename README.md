@@ -64,3 +64,7 @@ npx pnpm@11 build       # 构建
 ## In English
 
 Throne is a political simulation where you play the Jiajing Emperor. Each minister is played by a separate LLM that thinks, writes and acts on its own; a rules engine settles the world, and every run can be replayed from its event log. The [spectator page](https://unryuu.github.io/throne/) lets you step through a real run day by day, switching between what the emperor saw and what actually happened. The game text is Chinese.
+
+## 授权范围
+
+仅作者原创程序代码采用 [MITNC-1.0](LICENSE)。剧情、对白、人物文案、叙事提示词、美术、音频等创作素材，即使嵌在代码中也不在授权范围内。文档和第三方贡献另行保留权利。
