@@ -67,4 +67,4 @@ Throne is a political simulation where you play the Jiajing Emperor. Each minist
 
 ## 授权范围
 
-仅作者原创程序代码采用 [MITNC-1.0](LICENSE)。剧情、对白、人物文案、叙事提示词、美术、音频等创作素材，即使嵌在代码中也不在授权范围内。文档和第三方贡献另行保留权利。
+仅作者原创程序代码采用 [MITNC-1.1](LICENSE)。剧情、对白、人物文案、叙事提示词、美术、音频等创作素材，即使嵌在代码中也不在授权范围内。文档和第三方贡献另行保留权利。
